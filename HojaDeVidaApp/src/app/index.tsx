@@ -1,7 +1,7 @@
-
 import { Ionicons } from '@expo/vector-icons';
 import {
   Alert,
+  Linking,
   Platform,
   ScrollView,
   StyleSheet,
@@ -33,11 +33,11 @@ export default function Inicio() {
         />
 
         <Text style={estilos.nombre}>
-          William Estupiñan
+          Sebastian Suns
         </Text>
 
         <Text style={estilos.profesion}>
-          Aprendiz de Análisis y Desarrollo de Software (ADSO)
+          Aprendiz de Análisis y Desarrollo de Software(SENA-ADSO)
         </Text>
       </View>
 
@@ -47,11 +47,9 @@ export default function Inicio() {
         </Text>
 
         <Text style={estilos.parrafo}>
-          Desarrollador de software en formación, con conocimientos en desarrollo backend, administración y diseño de bases de datos y desarrollo de APIs REST. Tengo experiencia académica trabajando con tecnologías como Python, JavaScript, Node.js, Express.js, FastAPI y PostgreSQL.
+          Estudiante de desarrollo de software con enfoque en backend, diseño de bases de datos y creación de APIs REST. Cuento con experiencia práctica en entornos académicos utilizando Python, JavaScript, Node.js, Express.js, FastAPI y PostgreSQL.
 
-            Poseo fundamentos en lógica de programación, arquitectura y estructuración de aplicaciones, así como en gestión y manipulación de datos. He participado en proyectos académicos orientados a la creación de soluciones de software, aplicando principios de organización, eficiencia y buenas prácticas de desarrollo.
-
-            Me caracterizo por mi disposición para aprender, mejorar continuamente mis habilidades técnicas y afrontar nuevos retos. Tengo especial interés en el desarrollo backend y en la construcción de aplicaciones eficientes, escalables y fáciles de mantener.
+          Tengo bases sólidas en lógica de programación, arquitectura de software y gestión de datos, aplicadas en el desarrollo de soluciones eficientes y bien estructuradas bajo buenas prácticas. Me motiva el aprendizaje continuo y los nuevos desafíos técnicos, buscando siempre construir sistemas escalables y fáciles de mantener.
         </Text>
       </View>
 
@@ -61,37 +59,34 @@ export default function Inicio() {
         <MiBoton
           textoBoton="Enviar Correo"
           nombreIcono="mail"
-          colorBoton="#E86D64"
-          onPress={() =>
-            Alert.alert(
-              'Contacto por correo',
-              'Correo: williamestupinansilva@gmail.com'
-            )
-          }
+          colorBoton="#1512ca"
+          onPress={() => Linking.openURL('mailto:sunssebastian@gmail.com')}
         />
 
         <MiBoton
           textoBoton="Llamar"
           nombreIcono="call"
           colorBoton="#16A34A"
-          onPress={() =>
-            Alert.alert(
-              'Contacto',
-              'Teléfono: 3108505642'
-            )
-          }
+          onPress={() => Linking.openURL('tel:+573185521356')}
         />
 
         <MiBoton
           textoBoton="Repositorio Git"
           nombreIcono="logo-github"
           colorBoton="#171717"
-          onPress={() =>
-            Alert.alert(
-              'Repositorio Git',
-              'Aquí puedes consultar mis proyectos y trabajos de programación. https://github.com/williamestupinansilva-oss/HojaDeVida.git'
-            )
-          }
+          onPress={() => Linking.openURL('https://github.com/sebastiansuns-hub')}
+        />
+         <MiBoton
+          textoBoton="Facebook"
+          nombreIcono="logo-facebook"
+          colorBoton="#0353ff"
+          onPress={() => Linking.openURL('https://www.facebook.com/share/1ELnXS7SQk/?mibextid=wwXIfr')}
+        />
+         <MiBoton
+          textoBoton="Instagram"
+          nombreIcono="logo-instagram"
+          colorBoton="#d4068f"
+          onPress={() => Linking.openURL('https://www.instagram.com/sebastian_sun5?knvt=MWhycWo2NzZ5cXl5&utm_source=qr')}
         />
       </View>
     </ScrollView>

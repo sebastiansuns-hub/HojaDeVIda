@@ -16,32 +16,38 @@ export default function Hobbies() {
     >
       <View style={estilos.encabezado}>
         <Text style={estilos.titulo}>
-          Mis Hobbies
+          Mis Hobbies diarios.
         </Text>
 
         <Text style={estilos.subtitulo}>
-          Actividades que disfruto realizar en mi tiempo libre.
+          Actividades que disfruto realizar en mi tiempo libre y dia a dia.
         </Text>
       </View>
+      <TarjetaHobby
+        nombre="Ver peliculas"
+        descripcion="Ver peliculas y alimentar mi mente."
+        detalle="Me gusta demasiado ver peliuculas ya que puedo alimentar mi cerebro por que la veo de todos los tipos y me sirve para hacer musica."
+        icono="📺"
+      />
 
       <TarjetaHobby
         nombre="Deporte"
-        descripcion="Jugar a el futbol y seguir creciendo en mi esatdo fisico."
-        detalle="Me interesa jugar futbol y llevarlo mas alla de un hobby verlo como profesional."
-        icono="⚽"
+        descripcion="Jugar a el basket y verlo ."
+        detalle="Me gusta demasiado jugar al basket y verlo, me encnata hacerlo todo los dias."
+        icono="🏀"
       />
 
       <TarjetaHobby
         nombre="Tecnología"
-        descripcion="me gusta explorar el mundo tecnologoico."
+        descripcion="me gusta explorar el mundo tecnologico."
         detalle="me gusta ver nuevas herramientas tecnologicas que aportan soluciones a diferentes necesidades."
         icono="💻"
       />
 
       <TarjetaHobby
         nombre="Música"
-        descripcion="cantar música en mi tiempo libre."
-        detalle="La música es una de las actividades para acompañar mis actividades diarias."
+        descripcion="cantar y hacer música en cualquier ocasion."
+        detalle="La música es una de las actividades indespensables para acompañar mis actividades diarias o para cualquier ocasion para hacer las cosas motivados."
         icono="🎵"
       />
     </ScrollView>

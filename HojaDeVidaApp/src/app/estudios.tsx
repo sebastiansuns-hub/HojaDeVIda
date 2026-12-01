@@ -11,12 +11,12 @@ export default function Estudios() {
       <View style={estilos.encabezado}>
         <Text style={estilos.titulo}>Formación Académica</Text>
         <Text style={estilos.descripcion}>
-          Mi trayectoria educativa y formación profesional.
+          Mi trayectoria educativa y titulación profesional.
         </Text>
       </View>
 
       <TarjetaEstudio
-        titulo="Análisis y Desarrollo de Software (ADSO)"
+        titulo="Análisis y Desarrollo de Software (SENA-ADSO)"
         institucion="Servicio Nacional de Aprendizaje - SENA"
         anio={2026}
         enCurso={true}
@@ -24,7 +24,7 @@ export default function Estudios() {
 
       <TarjetaEstudio
         titulo="Bachillerato Académico"
-        institucion="Gerardo Paredes Martinez"
+        institucion="Gerardo Paredes Martinez I.E.D"
         anio={2025}
         enCurso={false}
       />

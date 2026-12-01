@@ -25,17 +25,17 @@ export default function Experiencia() {
       </View>
 
       <TarjetaExperiencia
-        cargo="tecnico en programacion"
-        empresa="Proyecto académico - SENA"
+        cargo="tecnico en programacion de software"
+        empresa="SENA"
         periodo="2025"
-        descripcion="Desarrollo de aplicaciones web y móviles, creación de interfaces, programación y manejo de bases de datos como parte de mi formación."
+        descripcion="Desarrollo de aplicaciones web deportivas, creación de interfaces, programación y manejo de bases de datos como parte de mi formación."
       />
 
       <TarjetaExperiencia
-        cargo="Desarrollador de proyecto académico"
+        cargo="Desarrollador de proyecto académico-Backend"
         empresa="Proyecto ECHOSENA"
         periodo="2026"
-        descripcion="Participación en el desarrollo de una plataforma periodica"
+        descripcion="Participación en el desarrollo de un portal WEB para la verificacion de noticias falsas."
       />
     </ScrollView>
   );
